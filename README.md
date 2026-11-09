@@ -37,4 +37,4 @@ Before testing, please ensure that:
 - the dataset path is properly configured.
 ---
 
-Related training code will be made available soon...
+Related training code will be made available soon..
